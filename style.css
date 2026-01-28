@@ -1,0 +1,121 @@
+:root {
+    --primary: #0f3d91;
+    --secondary: #2563eb;
+    --bg: #f4f7fb;
+    --border: #cbd5e1;
+    --header: #eef2ff;
+  
+    --diff-bg: #fff1f2;      /* khác nhau */
+    --diff-text: #b91c1c;
+  
+    --same-bg: #ecfdf5;      /* giống nhau */
+    --same-text: #047857;
+  }
+  
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    padding: 18px;
+  }
+  
+  h2 {
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+  
+  .container {
+    display: flex;
+    gap: 18px;
+  }
+  
+  .table-box, .panel {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+  }
+  
+  .table-box { flex: 2; }
+  .panel { flex: 1; }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 8px;
+  }
+  
+  th {
+    background: var(--header);
+  }
+  
+  tbody tr:hover {
+    background: #e0e7ff;
+  }
+  
+  .group-select {
+    margin-bottom: 8px;
+  }
+  
+  .group-select label {
+    font-weight: 600;
+    font-size: 13px;
+  }
+  
+  .group-select select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+  }
+  
+  #compareBtn {
+    width: 100%;
+    margin: 8px 0 12px;
+    padding: 8px;
+    background: var(--secondary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  
+  #compareBtn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+  }
+  
+  .compare-table {
+    font-size: 12px;
+  }
+  
+  .compare-table th {
+    background: #dbeafe;
+    text-align: center;
+  }
+  
+  .compare-table td {
+    text-align: center;
+  }
+  
+  /* HIGHLIGHT */
+  .diff {
+    background: var(--diff-bg);
+    color: var(--diff-text);
+    font-weight: 600;
+  }
+  
+  .same {
+    background: var(--same-bg);
+    color: var(--same-text);
+  }
+  
+  .note {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  

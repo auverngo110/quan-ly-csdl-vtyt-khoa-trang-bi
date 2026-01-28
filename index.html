@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý CSDL VTYTTH – Khoa Trang bị</title>
+
+  <!-- SheetJS -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Quản lý CSDL VTYTTH – Khoa Trang bị</h2>
+
+<input type="file" id="excelFile" accept=".xlsx,.xls">
+
+<div class="container">
+
+  <!-- TABLE -->
+  <div class="table-box">
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Chọn</th>
+          <th>STT</th>
+          <th>Mã vật tư</th>
+          <th>Tên vật tư</th>
+          <th>Nhóm vật tư</th>
+          <th>Hãng SX</th>
+          <th>Nước SX</th>
+          <th>Nhà thầu</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <!-- PANEL -->
+  <div class="panel">
+    <h3>So sánh thông số kỹ thuật</h3>
+
+    <div class="group-select">
+      <label>Chọn nhóm vật tư</label>
+      <select id="groupSelect">
+        <option value="">-- Chọn nhóm --</option>
+      </select>
+    </div>
+
+    <button id="compareBtn" disabled>So sánh vật tư đã chọn</button>
+
+    <div id="techContent">
+      Chọn <b>nhóm vật tư</b> và tick ≥ 2 vật tư để so sánh
+    </div>
+  </div>
+
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
